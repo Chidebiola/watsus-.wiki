@@ -5,6 +5,7 @@
         text-align: center;
         border-top: 1px solid #e7e7e7;
         position: relative;
+        margin-top: 20px;
     }
 
     .floating-icons {
@@ -14,6 +15,7 @@
         transform: translateY(-50%);
         display: flex;
         flex-direction: column;
+        animation: float 2s ease-in-out infinite;
     }
 
     .floating-icons a {
@@ -24,6 +26,11 @@
     .floating-icons img {
         width: 32px;
         height: 32px;
+        transition: transform 0.3s;
+    }
+
+    .floating-icons img:hover {
+        transform: scale(1.2);
     }
 
     .back-to-top {
@@ -37,10 +44,23 @@
         text-align: center;
         text-decoration: none;
         box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: background-color 0.3s;
     }
 
     .back-to-top:hover {
         background-color: #0056b3;
+    }
+
+    @keyframes float {
+        0% {
+            transform: translateY(-50%) translateX(0);
+        }
+        50% {
+            transform: translateY(-50%) translateX(10px);
+        }
+        100% {
+            transform: translateY(-50%) translateX(0);
+        }
     }
 </style>
 
