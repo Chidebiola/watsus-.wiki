@@ -105,8 +105,104 @@ Here is the revised HTML code for the footer of your project's Wiki page on GitH
 
 ### How to Add the Footer to Your Wiki Page
 
-1. **Go to your GitHub repository**.
-2. **Navigate to the Wiki section**.
-3. **Edit the page** where you want to add the footer.
-4. **Paste the HTML code** at the bottom of the page.
-5. **Save the changes**.
+<style>
+    .footer-container {
+        background-color: #f8f9fa;
+        padding: 20px;
+        text-align: center;
+        border-top: 1px solid #e7e7e7;
+        margin-top: 20px;
+        position: relative;
+    }
+
+    .floating-icons {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        display: flex;
+        flex-direction: column;
+        z-index: 1000;
+    }
+
+    .floating-icons a {
+        margin: 5px 0;
+        text-decoration: none;
+    }
+
+    .floating-icons img {
+        width: 24px;
+        height: 24px;
+        transition: transform 0.3s;
+    }
+
+    .floating-icons img:hover {
+        transform: scale(1.2);
+    }
+
+    .back-to-top {
+        position: fixed;
+        bottom: 80px;
+        right: 20px;
+        background-color: #007bff;
+        color: white;
+        padding: 10px;
+        border-radius: 50%;
+        text-align: center;
+        text-decoration: none;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: background-color 0.3s;
+        z-index: 1000;
+    }
+
+    .back-to-top:hover {
+        background-color: #0056b3;
+    }
+</style>
+
+<div class="footer-container">
+    <p>
+        <strong>📈 Project Overview</strong><br>
+        Project Name: Watsus - Help users find what's sustainable<br>
+        Product Manager: Jean Noubeyo Noubeyo<br>
+        Team Members: William Sokol, Chidinma, Claire
+    </p>
+    <p>
+        <strong>🌟 Vision</strong><br>
+        Create a two-sided marketplace where users can rent or sell event-specific clothing (e.g., wedding dresses, pageant gowns) and buy or rent second-hand clothes. The platform aims to help users afford high-quality clothing for special occasions and reduce clothing waste by facilitating the resale and rental of underused items.
+    </p>
+    <p>
+        <strong>🎯 Goals</strong><br>
+        Create a shop utilizing user-generated images and form fields, searchable for ethnic clothing (e.g., African clothes).<br>
+        Develop a database for images of clothes with classification capabilities to extract fabric types, colors, and patterns.<br>
+        Implement image recognition using convolutional methods to extract information and represent cuts as vectors, building segmentation models.<br>
+        Create an exchange platform enabling users to trade items to afford new ones.<br>
+        Help users discover small businesses that make similar items.<br>
+        Enable users to get rid of excess unwanted items easily.
+    </p>
+    <p>
+        Follow us on:
+        <a href="https://twitter.com/yourproject" target="_blank">Twitter</a> |
+        <a href="https://www.facebook.com/yourproject" target="_blank">Facebook</a> |
+        <a href="https://www.linkedin.com/in/yourproject" target="_blank">LinkedIn</a>
+    </p>
+    <p>
+        Contact us at <a href="mailto:support@example.com">support@example.com</a>
+    </p>
+    <p>
+        &copy; 2024 Watsus. All rights reserved.
+    </p>
+</div>
+
+<div class="floating-icons">
+    <a href="https://twitter.com/yourproject" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter">
+    </a>
+    <a href="https://www.facebook.com/yourproject" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+    </a>
+    <a href="https://www.linkedin.com/in/yourproject" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733561.png" alt="LinkedIn">
+    </a>
+</div>
+
+<a href="#top" class="back-to-top">↑</a>
