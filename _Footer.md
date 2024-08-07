@@ -1,4 +1,50 @@
-<footer style="background-color: #f8f9fa; padding: 20px; text-align: center; border-top: 1px solid #e7e7e7; margin-top: 20px;">
+<style>
+    .footer-container {
+        background-color: #f8f9fa;
+        padding: 20px;
+        text-align: center;
+        border-top: 1px solid #e7e7e7;
+        position: relative;
+    }
+
+    .floating-icons {
+        position: fixed;
+        top: 50%;
+        right: 20px;
+        transform: translateY(-50%);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .floating-icons a {
+        margin: 10px 0;
+        text-decoration: none;
+    }
+
+    .floating-icons img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .back-to-top {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background-color: #007bff;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 50%;
+        text-align: center;
+        text-decoration: none;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .back-to-top:hover {
+        background-color: #0056b3;
+    }
+</style>
+
+<div class="footer-container">
     <p>
         <strong>📈 Project Overview</strong><br>
         Project Name: Watsus - Help users find what's sustainable<br>
@@ -97,4 +143,30 @@
         <strong>🎯 Goal for Today</strong><br>
         Begin the creation of the shop with user-generated images and searchable form fields for ethnic clothing (e.g., African clothes).
     </p>
-</footer>
+    <p>
+        Follow us on:
+        <a href="https://twitter.com/yourproject" target="_blank">Twitter</a> |
+        <a href="https://www.facebook.com/yourproject" target="_blank">Facebook</a> |
+        <a href="https://www.linkedin.com/in/yourproject" target="_blank">LinkedIn</a>
+    </p>
+    <p>
+        Contact us at <a href="mailto:support@example.com">support@example.com</a>
+    </p>
+    <p>
+        &copy; 2024 Watsus. All rights reserved.
+    </p>
+</div>
+
+<div class="floating-icons">
+    <a href="https://twitter.com/yourproject" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter">
+    </a>
+    <a href="https://www.facebook.com/yourproject" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+    </a>
+    <a href="https://www.linkedin.com/in/yourproject" target="_blank">
+        <img src="https://cdn-icons-png.flaticon.com/512/733/733561.png" alt="LinkedIn">
+    </a>
+</div>
+
+<a href="#top" class="back-to-top">↑</a>
